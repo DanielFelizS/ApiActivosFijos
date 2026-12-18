@@ -1,0 +1,6 @@
+@ApiActivosFijos_HostAddress = http://localhost:5203
+
+GET {{ApiActivosFijos_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
